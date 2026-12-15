@@ -1,0 +1,4 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/ by Giovanni Aggiustatutto.
+Covers the article text, the attached STL files and the author photos. No code in this project.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt

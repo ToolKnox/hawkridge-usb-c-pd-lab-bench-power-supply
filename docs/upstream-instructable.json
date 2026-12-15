@@ -1,0 +1,1376 @@
+{
+    "favorites": 147,
+    "featureFlag": true,
+    "keywords": [
+        "variable power supply",
+        "lab power supply",
+        "eletronics lab",
+        "electronics workshop",
+        "work light",
+        "3d printing",
+        "fusion 360",
+        "usb c",
+        "voltage regulator",
+        "fusion360"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "NatashaAtWork",
+    "urlString": "Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti",
+    "downloadUrl": "https://content.instructables.com/FV6/6FBO/MGJQ2FJU/FV66FBOMGJQ2FJU.jpg",
+    "publishDate": "2025-10-12 08:49:36.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/",
+    "title": "Portable USB-C Lab Bench Power Supply With Magnetic Lamp",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<p>To make this project, I used:<\/p><ol><li data-list=\"bullet\">XY-SK60X buck boost converter (<a href=\"https://it.aliexpress.com/item/1005007470743184.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">USB-C Power Delivery trigger board (<a href=\"https://it.aliexpress.com/item/1005007321092831.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">Black and red 45 mm crocodile clips (<a href=\"https://it.aliexpress.com/item/1005007507383014.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">XT60 connectors (<a href=\"https://it.aliexpress.com/item/1005007439734924.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">16AWG red and black silicone wire (<a href=\"https://it.aliexpress.com/item/1005007468075329.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">22AWG red and black wire<\/li><li data-list=\"bullet\">Heat shrink tubes<\/li><li data-list=\"bullet\">2x 2-pin magnetic connector pairs (<a href=\"https://it.aliexpress.com/item/1005005756793531.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">3x 1W 5600K white LEDs (<a href=\"https://it.aliexpress.com/item/1005007320860602.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">Current limited PWM LED driver (<a href=\"https://it.aliexpress.com/item/4000341086776.html\" rel=\"nofollow noopener noreferrer\">link here<\/a> or <a href=\"https://it.aliexpress.com/item/1005001298092034.html\" rel=\"nofollow noopener noreferrer\">new improved version<\/a>)<\/li><li data-list=\"bullet\">20 to 30 mm wide flat aluminum profile (or around 30x92 mm aluminum plate)<\/li><li data-list=\"bullet\">Thermal paste<\/li><li data-list=\"bullet\">Single pole 16 mm round switch (<a href=\"https://it.aliexpress.com/item/1005008432125669.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">2 mm thick transparent or frosted acrylic<\/li><li data-list=\"bullet\">6x M3x6 mm brass threaded inserts (<a href=\"https://it.aliexpress.com/item/1005008666672949.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">6x M3x14 mm black countersunk screws (<a href=\"https://it.aliexpress.com/item/1005007156195899.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">6x M3x8 mm round head screws (<a href=\"https://it.aliexpress.com/item/1005006211548561.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><li data-list=\"bullet\">6x M3 self locking nuts (<a href=\"https://it.aliexpress.com/item/1005006667385105.html\" rel=\"nofollow noopener noreferrer\">link here<\/a>)<\/li><\/ol><p>Tools:<\/p><ol><li data-list=\"bullet\">3D printer with white, red and black filament<\/li><li data-list=\"bullet\">Soldering iron<\/li><li data-list=\"bullet\">Hot glue<\/li><li data-list=\"bullet\">Screwdrivers, pliers and other basic tools<\/li><\/ol>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FGJJ5F4MGJQ2FIS.jpg",
+        "modifiedDate": "2025-10-11 12:02:18.0",
+        "width": 4172,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FV6/6FBO/MGJQ2FJU/FV66FBOMGJQ2FJU.jpg",
+        "imageNotes": [],
+        "id": "FV66FBOMGJQ2FJU",
+        "height": 3477
+    },
+    "maxStepsAllowed": 151,
+    "id": "E9OL7P1MGJQ20PG",
+    "editVersion": 2115,
+    "homePageFeaturedDate": "2025-10-13 13:55:22.0",
+    "views": 19488,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "NatashaAtWork",
+    "comments": 15,
+    "author": {
+        "website": {
+            "title": "",
+            "url": ""
+        },
+        "downloadUrl": "https://content.instructables.com/FZ8/Q027/L7887WB3/FZ8Q027L7887WB3.png",
+        "about": "DIY electronics, Arduino and ESP32 projects, home automation and much more! You can find me on YouTube (Giovanni Aggiustatutto) and on Instagram (@giovanniaggiustatutto).",
+        "socialHandles": [
+            {
+                "handle": "Giovanni Aggiustatutto",
+                "title": "YouTube"
+            },
+            {
+                "handle": "giovanniaggiustatutto",
+                "title": "Instagram"
+            }
+        ],
+        "id": "MMWN3O0L7887W9X",
+        "screenName": "Giovanni Aggiustatutto",
+        "isAdmin": false,
+        "followersCount": 669,
+        "recent": [
+            {
+                "urlString": "ESP32-Irrigation-System-With-Water-Reservoir",
+                "downloadUrl": "https://content.instructables.com/FXU/O0H8/MBM8UVWU/FXUO0H8MBM8UVWU.jpg",
+                "title": "ESP32 Irrigation System With Water Reservoir"
+            },
+            {
+                "urlString": "All-in-one-RGBW-LEDs-Controller-With-Temperature-a",
+                "downloadUrl": "https://content.instructables.com/FGH/FO8G/M7G7O1F8/FGHFO8GM7G7O1F8.jpg",
+                "title": "All-in-one RGBW LEDs Controller With Temperature and PIR Sensors!"
+            },
+            {
+                "urlString": "Solar-Christmas-Lights",
+                "downloadUrl": "https://content.instructables.com/FAP/MXNM/M471JDIO/FAPMXNMM471JDIO.jpg",
+                "title": "Solar Christmas Lights"
+            },
+            {
+                "urlString": "DIY-Smart-Energy-Meter-With-ESP32-Home-Assistant",
+                "downloadUrl": "https://content.instructables.com/FJW/M35Y/M2BVU801/FJWM35YM2BVU801.jpg",
+                "title": "DIY Smart Energy Meter With ESP32 + Home Assistant"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 336,
+            "files": [
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/PKbqzSM9YmU?feature=oembed\" title=\"Lo strumento indispensabile a cui NESSUNO ha mai pensato! Alimentatore da Banco USB-C FAI da TE\" width=\"1024\"><\/iframe>",
+                    "embedType": "VIDEO",
+                    "name": "Lo strumento indispensabile a cui NESSUNO ha mai pensato! Alimentatore da Banco USB-C FAI da TE",
+                    "modifiedDate": "2025-10-11 12:04:30.0",
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKK/QCAT/MGJQ2FKW/FKKQCATMGJQ2FKW.jpg",
+                    "imageNotes": [],
+                    "id": "FKKQCATMGJQ2FKW",
+                    "embedResourceUrl": "https://youtu.be/PKbqzSM9YmU",
+                    "embedHost": "YouTube",
+                    "embedAuthor": "Giovanni Aggiustatutto"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_01_26.25.jpg",
+                    "modifiedDate": "2025-10-11 13:15:27.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0H/R3Y0/MGJQ2L4J/F0HR3Y0MGJQ2L4J.jpg",
+                    "imageNotes": [],
+                    "id": "F0HR3Y0MGJQ2L4J",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_00_27.48.jpg",
+                    "modifiedDate": "2025-10-11 13:16:10.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGU/GWB8/MGJQ2L9H/FGUGWB8MGJQ2L9H.jpg",
+                    "imageNotes": [],
+                    "id": "FGUGWB8MGJQ2L9H",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_00_20.36.jpg",
+                    "modifiedDate": "2025-10-11 13:16:48.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FI4/LB9W/MGJQ2LCL/FI4LB9WMGJQ2LCL.jpg",
+                    "imageNotes": [],
+                    "id": "FI4LB9WMGJQ2LCL",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_01_33.98.jpg",
+                    "modifiedDate": "2025-10-11 13:15:53.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYH/386W/MGJQ2L6W/FYH386WMGJQ2L6W.jpg",
+                    "imageNotes": [],
+                    "id": "FYH386WMGJQ2L6W",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_00_29.56.jpg",
+                    "modifiedDate": "2025-10-11 13:25:24.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7H/030P/MGJQ2M1Q/F7H030PMGJQ2M1Q.jpg",
+                    "imageNotes": [],
+                    "id": "F7H030PMGJQ2M1Q",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_04.08.jpg",
+                    "modifiedDate": "2025-10-11 13:25:52.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYQ/UJNL/MGJQ2M4D/FYQUJNLMGJQ2M4D.jpg",
+                    "imageNotes": [],
+                    "id": "FYQUJNLMGJQ2M4D",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/",
+            "id": "S5WMJRVMGJQ21JA",
+            "title": "Portable USB-C Lab Bench Power Supply With Magnetic Lamp",
+            "body": "<p>Hi, I am Giovanni Aggiustatutto and welcome to this Instructable! In this guide I will show you how you can build a variable lab bench power supply, but not the usual one: a portable, super-compact and lightweight lab bench power supply powered by a USB-C port, with a bright magnetic lamp on top to illuminate the work area and many other useful functions. For those who make electronics projects, the variable power supply is an extremely useful tool, as it can be used to easily and safely power pretty much any circuit you are working on. These tools, however, have a big problem: they are huge and heavy, so not really made to be used for repairs on the go and out of the workshop. So I designed and built a very compact and portable lab bench power supply, with lots of useful features. To start with, the power supply has a USB-C port, so it can be powered using a phone charger or even a power bank to use it on the go. On the front we can adjust voltage and current, and on the display we can see the current draw of the load. On top we have some magnetic connectors that can be used to put additional modules on the power supply, like a lamp to illuminate our work area. This system is expandable, so you could build other modules, such as a soldering fume extractor or even an entire soldering station. On the front of the power supply we have a space to store the cables, to keep them always organized. Lastly, on the lamp we have a small tray to put screws in, to avoid loosing them every time when we are repairing a piece of equipment. All in all, a very useful project for any maker that works on the go or has little space in his workshop!<\/p><p>As always, I've also made a <a href=\"https://youtu.be/PKbqzSM9YmU\" rel=\"nofollow noopener noreferrer\">video about this project<\/a>, that you can find on my YouTube channel (it has <strong>English subtitles<\/strong>).<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 182,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FLJ/1S5E/MGJQ23UF/forge-derivs/a543bb891/Enclosure.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Enclosure.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-10-10 12:42:58.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F50/SRLC/MGJQ222K/F50SRLCMGJQ222K.png",
+                        "imageNotes": [],
+                        "id": "F50SRLCMGJQ222K",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Enclosure.stl",
+                    "modifiedDate": "2025-10-10 12:42:40.0",
+                    "downloadUrl": "https://content.instructables.com/FLJ/1S5E/MGJQ23UF/FLJ1S5EMGJQ23UF.stl",
+                    "id": "FLJ1S5EMGJQ23UF",
+                    "embedResourceUrl": "https://content.instructables.com/FLJ/1S5E/MGJQ23UF/FLJ1S5EMGJQ23UF.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F47/8QC0/MGJQ23UI/forge-derivs/bbf374a41/Rear-panel.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Rear-panel.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-10-10 12:42:59.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FDF/TK51/MGJQ2BHE/FDFTK51MGJQ2BHE.png",
+                        "imageNotes": [],
+                        "id": "FDFTK51MGJQ2BHE",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Rear panel.stl",
+                    "modifiedDate": "2025-10-10 12:42:41.0",
+                    "downloadUrl": "https://content.instructables.com/F47/8QC0/MGJQ23UI/F478QC0MGJQ23UI.stl",
+                    "id": "F478QC0MGJQ23UI",
+                    "embedResourceUrl": "https://content.instructables.com/F47/8QC0/MGJQ23UI/F478QC0MGJQ23UI.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_05_17.06.jpg",
+                    "modifiedDate": "2025-10-11 12:16:44.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6T/WO44/MGJQ2FQO/F6TWO44MGJQ2FQO.jpg",
+                    "imageNotes": [],
+                    "id": "F6TWO44MGJQ2FQO",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_05_07.34.jpg",
+                    "modifiedDate": "2025-10-11 12:16:38.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAV/LAZ7/MGJQ2FQ5/FAVLAZ7MGJQ2FQ5.jpg",
+                    "imageNotes": [],
+                    "id": "FAVLAZ7MGJQ2FQ5",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_49.46.jpg",
+                    "modifiedDate": "2025-10-11 12:16:48.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1L/51L4/MGJQ2FR4/F1L51L4MGJQ2FR4.jpg",
+                    "imageNotes": [],
+                    "id": "F1L51L4MGJQ2FR4",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_43.83.jpg",
+                    "modifiedDate": "2025-10-11 12:16:55.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVK/YN11/MGJQ2FRO/FVKYN11MGJQ2FRO.jpg",
+                    "imageNotes": [],
+                    "id": "FVKYN11MGJQ2FRO",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step1/3D-Printing-the-Case/",
+            "id": "S4L5SGNMGJQ21JB",
+            "title": "3D Printing the Case",
+            "body": "<p>The first step for making this portable lab bench power supply was designing the case to mount all the components. In my projects I always try to take care of the aesthetics and design of the final product, so I spent quite a lot of time in Fusion 360 to design all the different parts. When I was happy with the result, I sent them to the 3D printer. For the main body of the power supply, we need to print two parts: the main enclosure, that will house the voltage regulator and USB-C port, and the rear panel. To print these parts I used some white PLA filament, that will create a good match with the red color of the lamp. The main body has an opening on the front for storing the output cables.<\/p><p>Before installing any of the components in the 3D-printed box, I installed the four M3x6 mm threaded inserts on the four corners, that will be used later to secure the back panel with some screws. To install them I used my soldering iron set to 230°C.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step1/3D-Printing-the-Case/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 225,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_06_24.20.jpg",
+                    "modifiedDate": "2025-10-11 12:17:57.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F70/J55N/MGJQ2FTV/F70J55NMGJQ2FTV.jpg",
+                    "imageNotes": [],
+                    "id": "F70J55NMGJQ2FTV",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_06_31.03.jpg",
+                    "modifiedDate": "2025-10-11 12:18:01.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAI/KCQ4/MGJQ2FUF/FAIKCQ4MGJQ2FUF.jpg",
+                    "imageNotes": [],
+                    "id": "FAIKCQ4MGJQ2FUF",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_06_53.00.jpg",
+                    "modifiedDate": "2025-10-11 12:18:12.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCZ/5MRB/MGJQ2FVQ/FCZ5MRBMGJQ2FVQ.jpg",
+                    "imageNotes": [],
+                    "id": "FCZ5MRBMGJQ2FVQ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_01_00.24.jpg",
+                    "modifiedDate": "2025-10-11 14:15:32.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FF5/YB9U/MGJQ2MWE/FF5YB9UMGJQ2MWE.jpg",
+                    "imageNotes": [],
+                    "id": "FF5YB9UMGJQ2MWE",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step2/Voltage-Regulator-and-USB-C-Port/",
+            "id": "SESQB7NMGJQ21JC",
+            "title": "Voltage Regulator and USB-C Port",
+            "body": "<p>Now that we have the two 3D-printed parts that make the enclosure, we can start assembling our lab bench power supply. First I installed the digital voltage regulator, which snaps in place in the front opening. Then came the USB-C Power Delivery trigger board, which can be secured with some hot glue in front of the opening for the USB port. This board is essential for this project, because it allows us to choose what voltage we want to receive from the USB-C power supply, starting from 5V and going all the way to 20V. After connecting a USB-C power supply to the trigger board, by pressing the button I selected the output voltage of 20V, which is perfect for powering the voltage regulator module. It is worth mentioning that not all power supply can deliver up to 20V, but in that case the board is going to negotiate the highest possible voltage, that can be 9, 12 or 15V.<\/p><p>After the USB-C PD trigger board was set up, I used two pieces of AWG 16 wire to connect the + and - output terminals of the trigger board to the input terminals of the voltage regulator. At this point the screw terminals of the voltage regulator will not be easily accessible, but remember that they can be pulled out thanks to a built-in connector.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step2/Voltage-Regulator-and-USB-C-Port/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 276,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_27.36.jpg",
+                    "modifiedDate": "2025-10-11 14:18:22.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1G/U272/MGJQ2N17/F1GU272MGJQ2N17.jpg",
+                    "imageNotes": [],
+                    "id": "F1GU272MGJQ2N17",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_09.45.jpg",
+                    "modifiedDate": "2025-10-11 12:20:25.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBI/HAR6/MGJQ2FYY/FBIHAR6MGJQ2FYY.jpg",
+                    "imageNotes": [],
+                    "id": "FBIHAR6MGJQ2FYY",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_31.66.jpg",
+                    "modifiedDate": "2025-10-11 12:20:40.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIW/GDOT/MGJQ2G0B/FIWGDOTMGJQ2G0B.jpg",
+                    "imageNotes": [],
+                    "id": "FIWGDOTMGJQ2G0B",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_33.45.jpg",
+                    "modifiedDate": "2025-10-11 12:20:46.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FU6/IABC/MGJQ2G13/FU6IABCMGJQ2G13.jpg",
+                    "imageNotes": [],
+                    "id": "FU6IABCMGJQ2G13",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_21.11.jpg",
+                    "modifiedDate": "2025-10-11 12:20:34.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYQ/93YB/MGJQ2FZM/FYQ93YBMGJQ2FZM.jpg",
+                    "imageNotes": [],
+                    "id": "FYQ93YBMGJQ2FZM",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_15.66.jpg",
+                    "modifiedDate": "2025-10-11 14:18:06.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUQ/VGDV/MGJQ2MYV/FUQVGDVMGJQ2MYV.jpg",
+                    "imageNotes": [],
+                    "id": "FUQVGDVMGJQ2MYV",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step3/Output-Cables/",
+            "id": "SO52A51MGJQ21JD",
+            "title": "Output Cables",
+            "body": "<p>After taking care of the power input of the power supply, we need to take care of the cables that we are going to use to connect its output to the circuit we need to power. The obvious choice here are two crocodile clips, one for the positive terminal and one for GND. For this projects I choose two 45 mm-long ones, in addition to some 16 AWG silicone wires in red and black colors. I soldered these cables to the crocodile clips, before sliding the plastic cover on them. I cut the wires pretty short, at around 30 cm, as I wanted to keep the power supply as compact as possible. As I said before, on the front of the 3D-printed housing there is space for storing the cables. On the top-right corner there is a hole to pass the cables through, bringing them on the inside of the power supply. There I connected them to the two output terminals on the voltage regulator module.<\/p><p>As I designed this tool to be used on the go, I wanted to have the option to swap the crocodile clips with other output connectors, like a DC barrel jack for powering a device I'm repairing. So I cut the output cables in half and soldered a pair of XT60 connectors, one on the wires coming from the power supply and one on the wires going to the crocodile clips. After soldering the cables I protected the joints with some heat-shrink tubing, to prevent short circuits. To connect different types of output connectors, I just soldered to them more XT60 connectors that match the one on the power supply.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step3/Output-Cables/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 109,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_00_24.72.jpg",
+                    "modifiedDate": "2025-10-11 12:27:20.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVH/N9IU/MGJQ2GDJ/FVHN9IUMGJQ2GDJ.jpg",
+                    "imageNotes": [],
+                    "id": "FVHN9IUMGJQ2GDJ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_12_00.60.jpg",
+                    "modifiedDate": "2025-10-11 12:22:19.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFE/WQ7E/MGJQ2G2W/FFEWQ7EMGJQ2G2W.jpg",
+                    "imageNotes": [],
+                    "id": "FFEWQ7EMGJQ2G2W",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_12_46.16.jpg",
+                    "modifiedDate": "2025-10-11 12:27:54.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXJ/IZKX/MGJQ2GEJ/FXJIZKXMGJQ2GEJ.jpg",
+                    "imageNotes": [],
+                    "id": "FXJIZKXMGJQ2GEJ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_12_26.30.jpg",
+                    "modifiedDate": "2025-10-11 12:28:46.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRS/P7PI/MGJQ2GHK/FRSP7PIMGJQ2GHK.jpg",
+                    "imageNotes": [],
+                    "id": "FRSP7PIMGJQ2GHK",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step4/Modules/",
+            "id": "S6UY7XVMGJQ2K8C",
+            "title": "Modules",
+            "body": "<p>The main innovation of this project is the ability to add modules on top of the lab bench power supply, expanding its capabilities and creating a fully portable electronics station. For example, I created a work light as a module that snaps on top of the power supply, to have our work area always well-lit even in dark environments. These modules work thanks to a set of magnetic pogo pins I added on the top of the case of the power supply. These connectors not only give power to the modules, but also keep them secured to the power supply and give a really nice feeling when installing them.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step4/Modules/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 200,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_12_43.10.jpg",
+                    "modifiedDate": "2025-10-11 12:23:50.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5B/5CAF/MGJQ2G75/F5B5CAFMGJQ2G75.jpg",
+                    "imageNotes": [],
+                    "id": "F5B5CAFMGJQ2G75",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_12_10.82.jpg",
+                    "modifiedDate": "2025-10-11 12:22:24.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCP/XZYH/MGJQ2G3P/FCPXZYHMGJQ2G3P.jpg",
+                    "imageNotes": [],
+                    "id": "FCPXZYHMGJQ2G3P",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_12_22.72.jpg",
+                    "modifiedDate": "2025-10-11 12:22:31.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKW/OWDT/MGJQ2G4I/FKWOWDTMGJQ2G4I.jpg",
+                    "imageNotes": [],
+                    "id": "FKWOWDTMGJQ2G4I",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_05_18.08.jpg",
+                    "modifiedDate": "2025-10-11 12:29:22.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCT/S4D3/MGJQ2GJN/FCTS4D3MGJQ2GJN.jpg",
+                    "imageNotes": [],
+                    "id": "FCTS4D3MGJQ2GJN",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step5/Magnetic-Connectors/",
+            "id": "S0X09ITMGJQ21JE",
+            "title": "Magnetic Connectors",
+            "body": "<p>For this project we need two pairs of magnetic pogo pins, each one with two pins for positive and negative. Two connectors of the same type will be installed in the power supply case, in the two slots on the top. I connected the two connectors together with some wire, keeping in mind that they will be installed with opposite orientation. To avoid mistakes, I set the scheme of round side of the connector going to the positive and square side of the connector going to the negative. Installing the two connectors with opposite orientation will allow us to install the modules in both directions, without the risk of inverting the polarity. To one of the two connectors I also soldered two wires that will be used to give power to the connectors. After protecting the soldered joints with some heat-shrink tubing, I placed the connectors in the two slots, and secured them with hot glue. The two wires go to the positive and negative output terminals of the USB-C Power Delivery trigger board, where the input of the voltage regulator is also connected.<\/p><p>Lastly, I could close the back panel of the enclosure, using four black M3 countersunk screws.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step5/Magnetic-Connectors/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 218,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FMU/CHCT/MGJQ26EE/forge-derivs/73b903101/Lamp.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Lamp.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-10-10 23:54:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FIH/SM3S/MGJQ2LQU/FIHSM3SMGJQ2LQU.png",
+                        "imageNotes": [],
+                        "id": "FIHSM3SMGJQ2LQU",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Lamp.stl",
+                    "modifiedDate": "2025-10-10 23:54:20.0",
+                    "downloadUrl": "https://content.instructables.com/FMU/CHCT/MGJQ26EE/FMUCHCTMGJQ26EE.stl",
+                    "id": "FMUCHCTMGJQ26EE",
+                    "embedResourceUrl": "https://content.instructables.com/FMU/CHCT/MGJQ26EE/FMUCHCTMGJQ26EE.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FAT/FILI/MGJQ26EQ/forge-derivs/acb671e91/Lamp-rear-panel.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Lamp-rear-panel.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-10-10 23:54:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FKR/VTAV/MGJQ29B8/FKRVTAVMGJQ29B8.png",
+                        "imageNotes": [],
+                        "id": "FKRVTAVMGJQ29B8",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Lamp rear panel.stl",
+                    "modifiedDate": "2025-10-10 23:54:25.0",
+                    "downloadUrl": "https://content.instructables.com/FAT/FILI/MGJQ26EQ/FATFILIMGJQ26EQ.stl",
+                    "id": "FATFILIMGJQ26EQ",
+                    "embedResourceUrl": "https://content.instructables.com/FAT/FILI/MGJQ26EQ/FATFILIMGJQ26EQ.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_08_46.86.jpg",
+                    "modifiedDate": "2025-10-11 12:30:06.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FMG/CFIJ/MGJQ2GKQ/FMGCFIJMGJQ2GKQ.jpg",
+                    "imageNotes": [],
+                    "id": "FMGCFIJMGJQ2GKQ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_08_54.42.jpg",
+                    "modifiedDate": "2025-10-11 12:30:10.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7P/PHQZ/MGJQ2GLU/F7PPHQZMGJQ2GLU.jpg",
+                    "imageNotes": [],
+                    "id": "F7PPHQZMGJQ2GLU",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_08_57.80.jpg",
+                    "modifiedDate": "2025-10-11 12:30:15.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFY/OZUE/MGJQ2GMZ/FFYOZUEMGJQ2GMZ.jpg",
+                    "imageNotes": [],
+                    "id": "FFYOZUEMGJQ2GMZ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_13_38.88.jpg",
+                    "modifiedDate": "2025-10-11 12:30:20.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBK/EGL5/MGJQ2GO6/FBKEGL5MGJQ2GO6.jpg",
+                    "imageNotes": [],
+                    "id": "FBKEGL5MGJQ2GO6",
+                    "height": 2160
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F4P/AZHD/MGJQ8EQD/forge-derivs/6b7f9eb51/Inner-wall.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Inner-wall.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-10-17 03:36:32.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FMW/RX68/MGJQ9WK7/FMWRX68MGJQ9WK7.png",
+                        "imageNotes": [],
+                        "id": "FMWRX68MGJQ9WK7",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Inner wall.stl",
+                    "modifiedDate": "2025-10-17 03:36:14.0",
+                    "downloadUrl": "https://content.instructables.com/F4P/AZHD/MGJQ8EQD/F4PAZHDMGJQ8EQD.stl",
+                    "id": "F4PAZHDMGJQ8EQD",
+                    "embedResourceUrl": "https://content.instructables.com/F4P/AZHD/MGJQ8EQD/F4PAZHDMGJQ8EQD.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step6/3D-Printing-the-Lamp/",
+            "id": "SVB1CKRMGJQ21JF",
+            "title": "3D Printing the Lamp",
+            "body": "<p>Now that the lab bench power supply is complete, we can start focusing on the modules that can be added to it. I decided to build a work light, that will be very useful for keeping the work area bright when I'm doing some small repair or soldering on an electronic board, even if I am on the go in a not well-lit place. After a bit of work, I designed the lamp to match the aesthetics of the power supply. This time, I printed the parts using some red filament. As before, we have the main body of the lamp and the rear panel, which we are going to use to close the lamp. In addition to these parts, I also printed a thin black wall that slides on the inside of the lamp. That is used to prevent the bright light of the LEDs from spilling out the red housing of the lamp, turning making it glow in a very strange way.<\/p><p>Before installing the LEDs in the lamp housing, I installed two M3x6 mm threaded inserts in the holes on the two sides of the back panel, that will be used later to secure it with some screws to the lamp housing. As before, to install them I used my soldering iron set to 230°C.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step6/3D-Printing-the-Lamp/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 209,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FS1/1DGC/MGJQ26GG/forge-derivs/9309ab751/Plastic-washer.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Plastic-washer.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-10-10 23:56:25.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FWS/81D3/MGJQ282Q/FWS81D3MGJQ282Q.png",
+                        "imageNotes": [],
+                        "id": "FWS81D3MGJQ282Q",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Plastic washer.stl",
+                    "modifiedDate": "2025-10-10 23:56:08.0",
+                    "downloadUrl": "https://content.instructables.com/FS1/1DGC/MGJQ26GG/FS11DGCMGJQ26GG.stl",
+                    "id": "FS11DGCMGJQ26GG",
+                    "embedResourceUrl": "https://content.instructables.com/FS1/1DGC/MGJQ26GG/FS11DGCMGJQ26GG.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_08_59.77.jpg",
+                    "modifiedDate": "2025-10-11 12:31:41.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FO8/PS6V/MGJQ2GPO/FO8PS6VMGJQ2GPO.jpg",
+                    "imageNotes": [],
+                    "id": "FO8PS6VMGJQ2GPO",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_09_15.10.jpg",
+                    "modifiedDate": "2025-10-11 12:32:33.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXV/VIPF/MGJQ2GW0/FXVVIPFMGJQ2GW0.jpg",
+                    "imageNotes": [],
+                    "id": "FXVVIPFMGJQ2GW0",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_09_03.78.jpg",
+                    "modifiedDate": "2025-10-11 12:31:47.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDV/AZOE/MGJQ2GQW/FDVAZOEMGJQ2GQW.jpg",
+                    "imageNotes": [],
+                    "id": "FDVAZOEMGJQ2GQW",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_09_25.98.jpg",
+                    "modifiedDate": "2025-10-11 12:31:57.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6G/HPNJ/MGJQ2GTF/F6GHPNJMGJQ2GTF.jpg",
+                    "imageNotes": [],
+                    "id": "F6GHPNJMGJQ2GTF",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step7/LED-Assembly/",
+            "id": "SMB0G7HMGJQ21JG",
+            "title": "LED Assembly",
+            "body": "<p>Inside the lamp we are going to mount three 1W 5600K LEDs, that are going to produce the bright light that we need. The LEDs come with an aluminum PCB to dissipate some of the heat, but to improve heat dissipation I decided to mount them on an aluminum profile. I choose a strange \"E\" shaped on I had in my workshop, which I cut to around 92 mm and adapted with a file to fit inside the black part of the lamp enclosure, resting on the two supports on the sides. For this part, any flat aluminum profile about 20 to 30 mm wide should work great. If you have it, you could also cut a piece of an aluminum sheet to around 30x92 mm. After placing the LEDs on the aluminum part, I marked and drilled two holes to secure each LED with M3 screws. Before securing them, I put under each LED a bit of thermal paste (the one that's normally used when assembling custom PCs). Then I secured the LEDs to the aluminum profile with M3x8 mm screws and self-locking nuts. To prevent the screws from shorting the + and - pads on the PCBs of the LEDs, I 3D printed six small plastic washers.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step7/LED-Assembly/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 96,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_09_46.89.jpg",
+                    "modifiedDate": "2025-10-11 12:33:27.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FP6/DU9Z/MGJQ2GZ5/FP6DU9ZMGJQ2GZ5.jpg",
+                    "imageNotes": [],
+                    "id": "FP6DU9ZMGJQ2GZ5",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_09_49.55.jpg",
+                    "modifiedDate": "2025-10-11 12:38:11.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXX/3RGC/MGJQ2HUA/FXX3RGCMGJQ2HUA.jpg",
+                    "imageNotes": [],
+                    "id": "FXX3RGCMGJQ2HUA",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "09_43.09.jpg",
+                    "modifiedDate": "2025-10-11 12:40:19.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTC/XO6V/MGJQ2I09/FTCXO6VMGJQ2I09.jpg",
+                    "imageNotes": [],
+                    "id": "FTCXO6VMGJQ2I09",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_09_38.92.jpg",
+                    "modifiedDate": "2025-10-11 12:40:40.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FWX/XW8D/MGJQ2I1Z/FWXXW8DMGJQ2I1Z.jpg",
+                    "imageNotes": [],
+                    "id": "FWXXW8DMGJQ2I1Z",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step8/LED-Wiring/",
+            "id": "SMNMIV7MGJQ2K8I",
+            "title": "LED Wiring",
+            "body": "<p>And with that the LED assembly is finished, and we can move onto the electronics that will make the LEDs work. First off, each LED has a forward voltage of 3.4V, so with the 20V we have available from the USB-C port we can connect them in series (3.4V + 3.4V + 3.4V = 10.2V). To do this I used some short pieces of wire and connected the positive of one LED to the negative of the next one. In the end we should have two wires coming from the LED assembly, for positive and negative.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step8/LED-Wiring/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 233,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_11_08.40.jpg",
+                    "modifiedDate": "2025-10-11 12:35:17.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0X/RA9N/MGJQ2H5Z/F0XRA9NMGJQ2H5Z.jpg",
+                    "imageNotes": [],
+                    "id": "F0XRA9NMGJQ2H5Z",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_10_12.33.jpg",
+                    "modifiedDate": "2025-10-11 12:34:51.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2X/675R/MGJQ2H3S/F2X675RMGJQ2H3S.jpg",
+                    "imageNotes": [],
+                    "id": "F2X675RMGJQ2H3S",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_10_52.42.jpg",
+                    "modifiedDate": "2025-10-11 12:38:43.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGL/F1CR/MGJQ2HWO/FGLF1CRMGJQ2HWO.jpg",
+                    "imageNotes": [],
+                    "id": "FGLF1CRMGJQ2HWO",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_11_06.77.jpg",
+                    "modifiedDate": "2025-10-11 12:33:57.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBB/O0F1/MGJQ2H22/FBBO0F1MGJQ2H22.jpg",
+                    "imageNotes": [],
+                    "id": "FBBO0F1MGJQ2H22",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step9/LED-Driver-Circuit/",
+            "id": "SMT7ICEMGJQ21JH",
+            "title": "LED Driver Circuit",
+            "body": "<p>Before connecting the LEDs to power, we need a way to limit the current going to the LEDs to a safe level that will not burn them. For this purpose, we generally use a resistor, but in this case it would make use lose half of the energy in heat... and we are making a lamp, not a space heater. Looking for something more efficient, I got an LED driver circuit which uses PWM technology, making it up to 97% efficient. Connecting a load resistor to its output pads (in my case that was just an electric iron) with the multimeter in current mode connected in series, I adjusted the current going to it to about 180-200 mA by turning the small screw potentiometer on the PCB. In my case, it was impossible to achieve the right current setting as barely touching the potentiometer would result in huge changes in the current. So, I decided to desolder the potentiometer from the PCB, and replace it with two resistors of 10K Ohm and 3.3K Ohm in series to achieve the right current. Finding the right current may require a few tries with different resistor values, but apart from this the modification is not too hard. Once the right current was set, I could disconnect the load resistor and solder the two wires coming from the LEDs to the output pads of the LED driver.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step9/LED-Driver-Circuit/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 208,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_11_21.84.jpg",
+                    "modifiedDate": "2025-10-11 12:41:59.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F45/LTXR/MGJQ2I5D/F45LTXRMGJQ2I5D.jpg",
+                    "imageNotes": [],
+                    "id": "F45LTXRMGJQ2I5D",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_11_19.64.jpg",
+                    "modifiedDate": "2025-10-11 12:43:35.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FH7/M3Z0/MGJQ2I9F/FH7M3Z0MGJQ2I9F.jpg",
+                    "imageNotes": [],
+                    "id": "FH7M3Z0MGJQ2I9F",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_12_27.33.jpg",
+                    "modifiedDate": "2025-10-11 12:41:54.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJR/OL6X/MGJQ2I3O/FJROL6XMGJQ2I3O.jpg",
+                    "imageNotes": [],
+                    "id": "FJROL6XMGJQ2I3O",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_10_40.94.jpg",
+                    "modifiedDate": "2025-10-11 12:42:43.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F00/OQD3/MGJQ2I76/F00OQD3MGJQ2I76.jpg",
+                    "imageNotes": [],
+                    "id": "F00OQD3MGJQ2I76",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step10/Lamp-Circuit/",
+            "id": "STXU5S4MGJQ21JI",
+            "title": "Lamp Circuit",
+            "body": "<p>If we try powering it with 20V, the LED circuit works just fine. So, it's time to connect it to the rest of the power supply using the magnetic pogo pins. First, I soldered two wires to the input terminals of the LED driver board. On the positive wire I put a single pole 16 mm round switch, that will be used to turn the lamp on and off. Then I took two magnetic connectors that matched the ones on the power supply, and connected their positive and negative pins together with two pieces of wire, following the scheme of positive-round and negative-square. To the two pins of one of the connectors I also soldered the positive wire coming from the switch and the negative wire coming from the LED driver. As before, I protected the soldered joints with some heat-shrink tubing. Before installing the circuit in the lamp, I plugged in the power supply with a USB-C power adapter and snapped the magnetic connectors of the lamp on the ones of the power supply, taking care of keeping the switch of the light on the off position. With a multimeter I checked that I had power coming from the magnetic connectors, and that the polarity was right. <\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step10/Lamp-Circuit/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 126,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07.54.jpg",
+                    "modifiedDate": "2025-10-11 12:53:57.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2K/RR7K/MGJQ2J1H/F2KRR7KMGJQ2J1H.jpg",
+                    "imageNotes": [],
+                    "id": "F2KRR7KMGJQ2J1H",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_13_56.02.jpg",
+                    "modifiedDate": "2025-10-11 14:20:17.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0S/IJ6X/MGJQ2N85/F0SIJ6XMGJQ2N85.jpg",
+                    "imageNotes": [],
+                    "id": "F0SIJ6XMGJQ2N85",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_00.18.jpg",
+                    "modifiedDate": "2025-10-11 12:55:52.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQ1/UE90/MGJQ2J94/FQ1UE90MGJQ2J94.jpg",
+                    "imageNotes": [],
+                    "id": "FQ1UE90MGJQ2J94",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_04.74.jpg",
+                    "modifiedDate": "2025-10-11 12:47:23.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAX/NQLR/MGJQ2IMB/FAXNQLRMGJQ2IMB.jpg",
+                    "imageNotes": [],
+                    "id": "FAXNQLRMGJQ2IMB",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_13_00.35.jpg",
+                    "modifiedDate": "2025-10-11 12:45:41.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPS/TPMD/MGJQ2IGP/FPSTPMDMGJQ2IGP.jpg",
+                    "imageNotes": [],
+                    "id": "FPSTPMDMGJQ2IGP",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step11/Light-Diffuser/",
+            "id": "SEBT2WJMGJQ2K8O",
+            "title": "Light Diffuser",
+            "body": "<p>Now that the circuit of the lamp is finished we can move on assembling the lamp. First, we need a diffuser for light of the LEDs. To make it, I cut a piece of 2 mm transparent acrylic to around 36x94 mm. With some 180 and 320 grit sandpaper, I sanded it on both sides to achieve a matte finish that will be perfect for diffusing the light. Of course, if you have available some matte acrylic, that would create an even better result. Before placing the acrylic inside the lamp, I cover its edges with black electrical tape, still to avoid having light spilling from the lamp housing. The acrylic piece can be secured by just sliding in the black inner wall of the lamp.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step11/Light-Diffuser/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 172,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_12_49.78.jpg",
+                    "modifiedDate": "2025-10-11 12:45:37.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXI/GGNM/MGJQ2IEW/FXIGGNMMGJQ2IEW.jpg",
+                    "imageNotes": [],
+                    "id": "FXIGGNMMGJQ2IEW",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_13_31.18.jpg",
+                    "modifiedDate": "2025-10-11 12:46:05.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBO/NE23/MGJQ2IIM/FBONE23MGJQ2IIM.jpg",
+                    "imageNotes": [],
+                    "id": "FBONE23MGJQ2IIM",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_13_34.78.jpg",
+                    "modifiedDate": "2025-10-11 14:21:17.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6U/H1MT/MGJQ2NHI/F6UH1MTMGJQ2NHI.jpg",
+                    "imageNotes": [],
+                    "id": "F6UH1MTMGJQ2NHI",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_13_23.20.jpg",
+                    "modifiedDate": "2025-10-11 12:58:34.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVX/JVYT/MGJQ2JLB/FVXJVYTMGJQ2JLB.jpg",
+                    "imageNotes": [],
+                    "id": "FVXJVYTMGJQ2JLB",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_33.52.jpg",
+                    "modifiedDate": "2025-10-11 12:58:56.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FF5/LWVN/MGJQ2JNU/FF5LWVNMGJQ2JNU.jpg",
+                    "imageNotes": [],
+                    "id": "FF5LWVNMGJQ2JNU",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step12/Lamp-Assembly/",
+            "id": "SLG9RQLMGJQ21JJ",
+            "title": "Lamp Assembly",
+            "body": "<p>This part has on the inside two supports for the LED aluminum assembly, that can be installed with hot glue taking care of keeping the LEDs centered vertically. Then comes the power switch, that can be inserted in the hole on the top of the lamp housing. To do this, we need to temporarily desolder the wires from its terminals, which we can cover with heat-shrink tubing after soldering the wires again. Lastly we can install the magnetic pogo pins in the slots on the bottom of the lamp. To achieve a good alignment with the ones on the power supply, I put the lamp on top of the power supply and let the connectors magnetically align themselves. I then secured the connectors using some hot glue. Using a zip tie I fixed the LED driver PCB to the rest of the wiring of the lamp. The last thing we need to to is to close the rear panel of the lamp, using two black M3 countersunk screws from the two sides.<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step12/Lamp-Assembly/"
+        },
+        {
+            "stepIndex": 13,
+            "wordCount": 287,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Progetto senza titolo.gif",
+                    "modifiedDate": "2025-10-11 13:13:51.0",
+                    "width": 864,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRP/QX4X/MGJQ2KZ9/FRPQX4XMGJQ2KZ9.gif",
+                    "imageNotes": [],
+                    "id": "FRPQX4XMGJQ2KZ9",
+                    "height": 864
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_07_04.08.jpg",
+                    "modifiedDate": "2025-10-11 13:06:47.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRI/JS8G/MGJQ2KF7/FRIJS8GMGJQ2KF7.jpg",
+                    "imageNotes": [],
+                    "id": "FRIJS8GMGJQ2KF7",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_01_00.24.jpg",
+                    "modifiedDate": "2025-10-11 13:08:01.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYK/5JMP/MGJQ2KII/FYK5JMPMGJQ2KII.jpg",
+                    "imageNotes": [],
+                    "id": "FYK5JMPMGJQ2KII",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "00_00_29.56.jpg",
+                    "modifiedDate": "2025-10-11 13:08:24.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRX/WEVO/MGJQ2KL4/FRXWEVOMGJQ2KL4.jpg",
+                    "imageNotes": [],
+                    "id": "FRXWEVOMGJQ2KL4",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step13/Testing/",
+            "id": "SF8FABMMGJQ21JK",
+            "title": "Testing",
+            "body": "<p>Now comes the best part: snapping the lamp on top of the power supply with the magnetic connectors. Apart from the amazing feeling given by the magnetic connectors, the lamp itself works really well, effectively illuminating the work area in front of the power supply. On top of the lamp we have a small tray that is really useful to put screws in when we are opening some electronic device. The lab bench power supply itself also works well, allowing us to adjust voltage and current using the buttons and the know while seeing the values on the display. The display also shows useful data like the current draw of the connected load. By doing some tests using a multimeter, we can say that the voltage adjustment is definitely precise enough for most use cases, while the current limiting has an offset of a few milliamps, which generally isn't a problem either. The opening on the front can be used to store the output cables of the power supply, and on the back it has a hook to secure them with a velcro tie to keep them neat and organized. The ability to power the whole lab bench power supply from a single USB-C cable makes it the perfect tool to use on the go, connecting it to the power adapter of our phone or laptop or even to a USB-C power bank.<\/p><p>In the end, I am really happy with how this project turned out, from the point of view of both function and design. I hope this guide was useful and inspired you to create something unique for your workshop. To see more details about the project, watch the <a href=\"https://youtu.be/PKbqzSM9YmU\" rel=\"nofollow noopener noreferrer\">video on my YouTube channel<\/a>. Bye!<\/p>",
+            "url": "https://www.instructables.com/Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti/step13/Testing/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "tools",
+            "title": "Tools",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/E9OL7P1MGJQ20PG",
+    "modifiedDate": "2025-10-22 05:36:39.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "13_33.94.jpg",
+            "modifiedDate": "2025-10-11 12:57:54.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FKT/EL7S/MGJQ2JH3/FKTEL7SMGJQ2JH3.jpg",
+            "imageNotes": [],
+            "id": "FKTEL7SMGJQ2JH3",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_06_50.70.jpg",
+            "modifiedDate": "2025-10-11 12:18:06.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F6O/IHEC/MGJQ2FV2/F6OIHECMGJQ2FV2.jpg",
+            "imageNotes": [],
+            "id": "F6OIHECMGJQ2FV2",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_14_14.26.jpg",
+            "modifiedDate": "2025-10-11 13:03:03.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F64/BQ6J/MGJQ2K3D/F64BQ6JMGJQ2K3D.jpg",
+            "imageNotes": [],
+            "id": "F64BQ6JMGJQ2K3D",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_09_13.27.jpg",
+            "modifiedDate": "2025-10-11 12:47:10.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FQQ/AP3A/MGJQ2IKG/FQQAP3AMGJQ2IKG.jpg",
+            "imageNotes": [],
+            "id": "FQQAP3AMGJQ2IKG",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_11.90.jpg",
+            "modifiedDate": "2025-10-11 12:54:02.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FIM/CWRX/MGJQ2J3G/FIMCWRXMGJQ2J3G.jpg",
+            "imageNotes": [],
+            "id": "FIMCWRXMGJQ2J3G",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_10_09.29.jpg",
+            "modifiedDate": "2025-10-11 12:33:32.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FLS/BP4T/MGJQ2H0J/FLSBP4TMGJQ2H0J.jpg",
+            "imageNotes": [],
+            "id": "FLSBP4TMGJQ2H0J",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_09_19.96.jpg",
+            "modifiedDate": "2025-10-11 12:31:52.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F52/PCD7/MGJQ2GS5/F52PCD7MGJQ2GS5.jpg",
+            "imageNotes": [],
+            "id": "F52PCD7MGJQ2GS5",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_12_35.28.jpg",
+            "modifiedDate": "2025-10-11 12:22:36.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FOF/E6TK/MGJQ2G5C/FOFE6TKMGJQ2G5C.jpg",
+            "imageNotes": [],
+            "id": "FOFE6TKMGJQ2G5C",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_08_07.98.jpg",
+            "modifiedDate": "2025-10-11 12:26:50.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F04/TIVE/MGJQ2GCK/F04TIVEMGJQ2GCK.jpg",
+            "imageNotes": [],
+            "id": "F04TIVEMGJQ2GCK",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_03_56.55.jpg",
+            "modifiedDate": "2025-10-11 12:20:19.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FVV/QRUO/MGJQ2FYA/FVVQRUOMGJQ2FYA.jpg",
+            "imageNotes": [],
+            "id": "FVVQRUOMGJQ2FYA",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_08_32.56.jpg",
+            "modifiedDate": "2025-10-11 12:09:17.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FY2/10KD/MGJQ2FPD/FY210KDMGJQ2FPD.jpg",
+            "imageNotes": [],
+            "id": "FY210KDMGJQ2FPD",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_03_46.94.jpg",
+            "modifiedDate": "2025-10-11 12:06:44.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F4E/PYFV/MGJQ2FN0/F4EPYFVMGJQ2FN0.jpg",
+            "imageNotes": [],
+            "id": "F4EPYFVMGJQ2FN0",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_02_46.88.jpg",
+            "modifiedDate": "2025-10-11 12:06:38.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FPZ/9K4G/MGJQ2FMP/FPZ9K4GMGJQ2FMP.jpg",
+            "imageNotes": [],
+            "id": "FPZ9K4GMGJQ2FMP",
+            "height": 2160
+        }
+    ],
+    "suppliesFiles": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_00_55.55.jpg",
+            "modifiedDate": "2025-10-11 12:07:56.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FHB/TACE/MGJQ2FND/FHBTACEMGJQ2FND.jpg",
+            "imageNotes": [],
+            "id": "FHBTACEMGJQ2FND",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_02_10.52.jpg",
+            "modifiedDate": "2025-10-11 12:06:27.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F97/22Y2/MGJQ2FM5/F9722Y2MGJQ2FM5.jpg",
+            "imageNotes": [],
+            "id": "F9722Y2MGJQ2FM5",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_03_56.55.jpg",
+            "modifiedDate": "2025-10-11 12:18:44.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FLC/Q90C/MGJQ2FWD/FLCQ90CMGJQ2FWD.jpg",
+            "imageNotes": [],
+            "id": "FLCQ90CMGJQ2FWD",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "00_02_24.84.jpg",
+            "modifiedDate": "2025-10-11 12:06:33.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FUF/Y4SI/MGJQ2FMF/FUFY4SIMGJQ2FMF.jpg",
+            "imageNotes": [],
+            "id": "FUFY4SIMGJQ2FMF",
+            "height": 2160
+        }
+    ],
+    "status": "PUBLISHED",
+    "featuredDate": "2025-10-13 13:55:22.0"
+}
